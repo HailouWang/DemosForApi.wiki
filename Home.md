@@ -16,9 +16,9 @@
 
 请参阅：[Demos以及路径详情](https://github.com/HailouWang/DemosForApi/wiki/DemosAndApi-%E4%BB%A5%E5%8F%8A%E8%B7%AF%E5%BE%84-%E8%AF%A6%E6%83%85)
 
-备注：
+备注：关注我的技术公众号，查看更多优质技术文章推送~
 
-[关注我的技术公众号，查看更多优质技术文章推送~](https://github.com/HailouWang/myResource/blob/master/gongzhonghao.png)
+![关注我的技术公众号，查看更多优质技术文章推送~](https://github.com/HailouWang/myResource/blob/master/gongzhonghao.png)
 
 # 四、打赏
 
